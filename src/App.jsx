@@ -16,7 +16,7 @@ export default function App() {
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
-    fetch('/technologies.json')
+    fetch(`${import.meta.env.BASE_URL}technologies.json`)
       .then((res) => res.json())
       .then((data) => {
         if (!cancelled) {
