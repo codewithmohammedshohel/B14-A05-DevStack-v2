@@ -55,9 +55,7 @@ export default function Navbar() {
             </svg>
           </button>
           <a href="#home" className="flex items-center gap-2">
-            <span className="w-8 h-8 rounded-lg brand-gradient flex items-center justify-center text-white font-bold text-sm">
-              DS
-            </span>
+            <img src="/B14-A05-DevStack-v2/logo-text.png" alt="Dev Stack" className="w-8 h-8 rounded-lg brand-gradient flex items-center justify-center text-white font-bold text-sm" />
             <span className="text-base font-semibold text-gray-800">
               Dev <span className="font-bold text-gray-900">Stack</span>
             </span>
