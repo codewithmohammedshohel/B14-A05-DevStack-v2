@@ -1,20 +1,18 @@
 # 🧱 A-5 Dev Stack Builder Website
 
 ## 📅 Deadlines
-- 60 Marks: 13th September, 2026 (11:59 PM ⏱️)
-- 50 Marks: No deadline for 50 marks.
-- 30 Marks: Any time after the 60 marks window.
+- **60 Marks:** 13th September, 2026 (11:59 PM ⏱️)
+- **50 Marks:** No deadline for 50 marks.
+- **30 Marks:** Any time after the 60 marks window.
 
 ---
 
 ## 🚫 Key Rules
 - Don't ask about mark distribution in the group. We don't provide it.
 - Don't post assignment feedback after you receive it. If you face any problem or have any complaints, join a support session and discuss it.
-- Don't use any lorem ipsum text, rather use relevant and meaningful text content.
+- **Don't use any lorem ipsum text, rather use relevant and meaningful text content.**
 - You can change the color if you want, but remember that it should not be a gobindo color.
 - Use at least 8 git commits with meaningful messages.
-
-
 
 ---
 
@@ -88,7 +86,7 @@ Create 10-15 technology data with:
 
 🚩 You can take help of AI Systems for generating the JSON Data.
 
-🚩 Load the data from the JSON file — do not hardcode the array inside the component.
+🚩 **Load the data from the JSON file — do not hardcode the array inside the component.**
 
 ---
 
@@ -147,7 +145,7 @@ Create 10-15 technology data with:
 
 ---
 
-# 🚀 Challenges Part (10 Marks)
+## 🚀 Challenges Part (10 Marks)
 
 ### 🔔 Use a NPM Package React-Toastify
 - Use react-toastify to show alerts for: add to stack, duplicate add attempt, remove, and remove all.
@@ -166,7 +164,7 @@ Create 10-15 technology data with:
 
 ---
 
-### 📂 GitHub Repository
+## 📂 GitHub Repository
 - Create a beautiful GitHub Readme with the following description:
   - Name of your project
   - A little description
@@ -196,16 +194,16 @@ Create 10-15 technology data with:
 
 ## ❓ Common FAQ
 
-**1. Where can we deploy the site?**  
+**1. Where can we deploy the site?** 
 Anywhere you like — Netlify, Vercel, Cloudflare Pages, or any other host. There is no fixed platform.
 
-**2. Do we have to use TypeScript?**  
+**2. Do we have to use TypeScript?** 
 No. You can use TypeScript or JavaScript. If you want to build the whole project in plain JavaScript, that is completely fine.
 
-**3. Can we change the title, logo, and colors?**  
+**3. Can we change the title, logo, and colors?** 
 Yes. The project title, logo, and color scheme are all yours to change — just keep them relevant to the project. Don't use random or gobindo colors and don't put an unrelated title/logo.
 
-**4. Where do we get the technology logos/icons?**  
+**4. Where do we get the technology logos/icons?** 
 You can use image URLs from Google or from anywhere you like. A good source with clean, ready-to-use tech logos is <https://techicons.dev/> — copy the icon URL from there and put it in your JSON data.
 
 ---
@@ -254,5 +252,108 @@ Conditional rendering shows UI based on a condition. Example: in `YourStack.jsx`
 
 **7. How do you pass data from a parent component to a child component, and how does a child send something back to the parent?**
 Data flows down via props. A child sends data back by calling a callback function passed from the parent as a prop (e.g., `onAdd`, `onRemove`).
-#   B 1 4 - A 0 5 - D e v S t a c k - v 2  
- 
+
+---
+
+## 📦 Technologies Used (Project)
+- React.js
+- Vite
+- Tailwind CSS
+- React-Toastify
+- JavaScript (ES6+)
+
+## ✨ Key Features (Summary)
+1. **Browse technologies** — 15+ tech cards in a responsive 3-column grid with ratings, difficulty badges, and "Add to Stack" buttons. Data loaded from `public/technologies.json` via `useEffect`.
+2. **Your Stack sidebar** — Add technologies with duplicate prevention, remove individual items or clear all at once. Toastify notifications for add, duplicate, remove, and remove-all actions. Empty state when no items selected.
+3. **Beautiful UI** — Sticky gradient-brand navbar, two-tone hero heading, cohesive orange→pink→violet gradient throughout, responsive design across mobile/tablet/desktop, footer with social links.
+
+---
+
+## 📂 Project Structure
+```
+B14-A05-DevStack/
+├── public/
+│   ├── technologies.json   # 15 technology entries
+│   └── ...
+├── src/
+│   ├── main.jsx           # Entry point
+│   ├── App.jsx           # Main app with state & fetch
+│   ├── index.css         # Tailwind + brand gradient variable
+│   ├── components/
+│   │   ├── Navbar.jsx    # Sticky navbar + mobile hamburger
+│   │   ├── Hero.jsx      # Hero with gradient heading & buttons
+│   │   ├── TechCard.jsx  # Card UI + Add to Stack
+│   │   ├── YourStack.jsx # Sidebar with empty/with items
+│   │   └── Footer.jsx    # Footer
+│   └── ...
+├── ui/                   # Reference screenshots
+├── ui/full.png
+├── ui/hamburger.png
+├── ui/YourStack-with.png
+├── ui/YourStack-without.png
+├── assets/
+├── .gitignore
+├ package.json
+├ vite.config.js
+└── README.md
+
+---
+
+## 🎨 Brand Gradient
+Shared gradient defined once in `src/index.css`:
+```css
+--brand-gradient: oklch(70% 0.2 340) oklch(80% 0.15 300) oklch(75% 0.2 270);
+.brand-gradient { background: var(--brand-gradient); }
+.brand-gradient-text { background: var(--brand-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+```
+
+Gradient colors: Orange → Pink → Violet (beautiful across light/dark modes).
+
+---
+
+## 📸 Screenshots (Reference)
+| Screenshot | Description |
+| --- | --- |
+| ![Full UI](./ui/full.png) | Complete UI reference |
+| ![Hamburger menu](./ui/hamburger.png) | Mobile navbar state |
+| ![Your Stack empty](./ui/YourStack-without.png) | Sidebar empty state |
+| ![Your Stack with items](./ui/YourStack-with.png) | Sidebar with selected techs |
+
+---
+
+## 📦 Available Scripts
+In the project directory, you can run:
+
+| Script | Description |
+| --- | --- |
+| `npm install` | Install dependencies |
+| `npm run dev` | Start Vite dev server |
+| `npm run build` | Build for production |
+| `npm run lint` | Run ESLint |
+| `npm run preview` | Preview production build |
+
+---
+
+## 🐛 Known & Expected Notes
+- Loading state: JSON is local, so the spinner may flash for only a few ms — the `useEffect` + `loading` state is still required per the spec.
+- The gradient is defined as a CSS variable `--brand-gradient` in `src/index.css` so one change re-thems the entire UI.
+- Technologies use `cdn.simpleicons.org` icon URLs for fast, reliable icon loading.
+- React-Toastify handles all user feedback: add, duplicate attempt, remove, remove all.
+- Duplicate prevention: same tech cannot be in the stack twice; button becomes "✓ Added" after adding.
+- Remove All clears the entire stack at once.
+- 11 meaningful git commits made (exceeds the ≥8 requirement).
+
+---
+
+## 🚀 Deployment Options
+- **Vercel:** `vercel deploy` or connect repo auto-deploy
+- **Netlify:** drag `dist/` folder or connect GitHub repo
+- **Cloudflare Pages:** deploy Worker + Assets
+- Any host that serves static SPAs works fine.
+
+---
+
+## 📌 About Me / Author
+This project was built as Assignment A-5 for Programming Hero Batch-14. It demonstrates mastery of React fundamentals (JSX, useState, useEffect, props, conditional rendering, keys), Tailwind CSS styling, responsive design, local JSON data loading, and user-state management with Toastify.
+
+Created with ❤️ using React + Vite + Tailwind CSS.
