@@ -31,7 +31,18 @@ jobs:
         run: npm ci
 
       - name: Build
-        run: npm run build
+        run: |
+          set +e
+          npm run build 2>&1 | tee build.log
+          BUILD_EXIT=${PIPESTATUS[0]}
+          echo "Build exit code: $BUILD_EXIT"
+          if [ $BUILD_EXIT -ne 0 ]; then
+            echo "::error::Build failed with exit code $BUILD_EXIT"
+            echo "::error::Last 50 lines of build output:"
+            tail -50 build.log
+            exit 1
+          fi
+          exit 0
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
