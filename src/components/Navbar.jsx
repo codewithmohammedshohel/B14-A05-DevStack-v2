@@ -10,9 +10,7 @@ export default function Navbar() {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         {/* Desktop: logo left */}
         <a href="#home" className="hidden md:flex items-center gap-2 shrink-0">
-          <span className="w-9 h-9 rounded-xl brand-gradient flex items-center justify-center text-white font-bold">
-            DS
-          </span>
+          <img src="/B14-A05-DevStack-v2/logo-text.png" alt="Dev Stack" className="w-9 h-9 rounded-xl" />
           <span className="text-lg font-semibold text-gray-800">
             Dev <span className="font-bold text-gray-900">Stack</span>
           </span>
@@ -24,9 +22,7 @@ export default function Navbar() {
             <li key={link}>
               <a
                 href={`#${link.toLowerCase()}`}
-                className={`text-sm font-medium transition-colors ${
-                  link === 'Home' ? 'text-pink-500' : 'text-gray-600 hover:text-gray-900'
-                }`}
+                className={`text-sm font-medium transition-colors ${\n                  link === 'Home' ? 'text-pink-500' : 'text-gray-600 hover:text-gray-900'\n                }`}
               >
                 {link}
               </a>
@@ -89,14 +85,12 @@ export default function Navbar() {
                 <a
                   href={`#${link.toLowerCase()}`}
                   onClick={() => setOpen(false)}
-                  className={`block py-2 text-sm font-medium ${
-                    link === 'Home' ? 'text-pink-500' : 'text-gray-600'
-                  }`}
+                  className={`block py-2 text-sm font-medium ${\n                    link === 'Home' ? 'text-pink-500' : 'text-gray-600'\n                  }`}
                 >
                   {link}
                 </a>
               </li>
-            ))}
+            ))
           </ul>
         </div>
       )}
