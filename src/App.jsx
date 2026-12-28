@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 
@@ -60,7 +60,7 @@ export default function App() {
       <Hero />
 
       <section id="technologies" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-        <div className="mb-8">
+        <div id="projects" className="mb-8">
           <h2 className="text-3xl sm:text-4xl font-extrabold">
             Explore the <span className="brand-gradient-text">Technologies</span>
           </h2>
@@ -70,11 +70,11 @@ export default function App() {
         {loading ? (
           <div className="flex items-center justify-center py-20">
             <div className="flex items-center gap-3 text-gray-500">
-              <svg className="animate-spin h-6 w-6" viewBox="0 0 24 24" fill="none">
+              <svg className="animate-spin h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
                 <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z" />
               </svg>
-              <span>Loading technologies…</span>
+              <span>Loading technologies...</span>
             </div>
           </div>
         ) : (
@@ -102,6 +102,7 @@ export default function App() {
         )}
       </section>
 
+      <div id="contact" />
       <Footer />
       <ToastContainer position="top-right" autoClose={2500} />
     </div>
