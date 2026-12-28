@@ -1,4 +1,4 @@
-const badgeColors = {
+﻿const badgeColors = {
   Popular: 'bg-blue-50 text-blue-600',
   Versatile: 'bg-green-50 text-green-600',
   Fast: 'bg-orange-50 text-orange-600',
@@ -32,8 +32,10 @@ export default function TechCard({ tech, isAdded, onAdd }) {
           </span>
         )}
       </div>
+
       <h3 className="text-lg font-bold text-gray-900">{tech.name}</h3>
       <p className="text-sm text-gray-600 flex-1">{tech.description}</p>
+
       <div className="flex flex-wrap items-center gap-2 text-xs">
         <span className="px-2.5 py-1 rounded-full bg-gray-100 text-gray-700 font-medium">
           {tech.category}
@@ -45,6 +47,7 @@ export default function TechCard({ tech, isAdded, onAdd }) {
           <span className="text-yellow-400">★</span> {tech.rating}
         </span>
       </div>
+
       <button
         onClick={() => onAdd(tech)}
         disabled={isAdded}

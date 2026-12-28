@@ -1,12 +1,12 @@
-export default function YourStack({ stack, onRemove, onRemoveAll }) {
+﻿export default function YourStack({ stack, onRemove, onRemoveAll }) {
   const count = stack.length;
+  const label = count === 1 ? 'Technology Selected' : 'Technologies Selected';
+
   return (
     <div className="bg-white border border-gray-100 rounded-2xl p-5 shadow-sm">
       <h3 className="text-lg font-bold text-gray-900">Your Stack</h3>
       <p className="text-sm text-gray-500 mt-0.5">
-        {count === 0
-          ? 'No technologies selected yet.'
-          : `${count} Technology Selected${count > 1 ? 's' : ''}`}
+        {count === 0 ? 'No technologies selected yet.' : `${count} ${label}`}
       </p>
 
       {count === 0 ? (
@@ -31,8 +31,9 @@ export default function YourStack({ stack, onRemove, onRemoveAll }) {
                 onClick={() => onRemove(tech.id)}
                 aria-label={`Remove ${tech.name}`}
                 className="text-gray-400 hover:text-red-500 text-lg leading-none px-1"
+                title="Remove"
               >
-                ×
+                ✕
               </button>
             </li>
           ))}
